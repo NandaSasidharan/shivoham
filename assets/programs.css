@@ -213,8 +213,13 @@ a.yoga-category-card p { margin: 0; font-size: 0.93rem; line-height: 1.7; color:
 .band > cite { margin-top: 1.25rem; }
 
 /* ── v2.5: logo in Nanda's card, evenly spaced between the text and the buttons ── */
-.about-logo { margin: 0.3rem 0 .15rem; }
+.about-logo { margin: 0.3rem 0 0.15rem; }
 .about-logo img { display: block; height: 50px; width: auto; }
 
 /* ── v2.6: About split in two sections ── */
 .about.about-teacher { background: var(--bg); }
+
+/* ── v2.7: homepage — main practices and upcoming workshops swap background colours ── */
+#yoga.practices { background: var(--bg-2); }
+#classes.classes-section { background: var(--bg); }
+#classes .class-row:hover { background: var(--bg-2); }
