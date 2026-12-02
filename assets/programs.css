@@ -223,3 +223,7 @@ a.yoga-category-card p { margin: 0; font-size: 0.93rem; line-height: 1.7; color:
 #yoga.practices { background: var(--bg-2); }
 #classes.classes-section { background: var(--bg); }
 #classes .class-row:hover { background: var(--bg-2); }
+
+/* ── v2.8: signature under the letter in the About section ── */
+.about-person .about-sign { margin: 0.4rem 0 0; font-family: 'Fraunces', serif; font-style: italic; font-size: 1.15rem; line-height: 1.5; color: var(--violet); }
+.about-person .about-sign span { display: block; font-family: 'Jost', sans-serif; font-style: normal; font-size: 0.82rem; letter-spacing: 0.04em; color: var(--text-lt); }
