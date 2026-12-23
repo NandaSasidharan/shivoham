@@ -64,6 +64,66 @@
       "registrationOpens": "2026-11-13"
     },
     {
+      "practice": "Surya Shakti",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "slots": [
+        [
+          "09:45",
+          "11:15"
+        ]
+      ],
+      "price": 100,
+      "tag": {
+        "en": "For those who practice Surya Kriya.",
+        "de": "Für diejenigen, die Surya Kriya praktizieren."
+      },
+      "summary": {
+        "en": "One 1.5 hour session",
+        "de": "Eine 1,5-stündige Sitzung"
+      },
+      "details": {
+        "en": "/yoga-for-health/#surya-shakti",
+        "de": "/de/yoga-fuer-innere-balance/#surya-shakti"
+      },
+      "description": {
+        "en": "One-day classical Hatha Yoga workshop on Surya Shakti, structured by Sadhguru and taught by Nanda in Kollbrunn near Zurich. One 1.5-hour session. For those who have learned Surya Kriya.",
+        "de": "Eintägiger klassischer Hatha-Yoga-Workshop über Surya Shakti, strukturiert von Sadhguru und unterrichtet von Nanda in Kollbrunn bei Zürich. Umfasst eine 1,5-stündige Einheit. Für Personen, die bereits Surya Kriya erlernt haben."
+      },
+      "image": "/images/Promo - PP041-2000px.webp",
+      "registrationOpens": "2026-12-23"
+    },
+    {
+      "practice": "Yoga and Living Well",
+      "mode": "online",
+      "kind": {
+        "en": "Online class",
+        "de": "Online-Kurs"
+      },
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "slots": [
+        [
+          "15:00",
+          "16:00"
+        ]
+      ],
+      "registrationOpens": "2026-12-23",
+      "tag": {
+        "en": "An Introduction to Classical Hatha Yoga",
+        "de": "Eine Einführung in das klassische Hatha-Yoga"
+      },
+      "summary": {
+        "en": "60 min session",
+        "de": "60-minütige Einheit"
+      },
+      "description": {
+        "en": "Live online class: An Introduction to Classical Hatha Yoga. One 60-minute session.",
+        "de": "Live-Online-Kurs: Eine Einführung in das klassische Hatha-Yoga. Eine 60-minütige Einheit."
+      },
+      "price": 0
+    },
+    {
       "practice": "Hatha Yoga for beginners Part I",
       "mode": "online",
       "kind": {
